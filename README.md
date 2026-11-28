@@ -88,6 +88,6 @@ I'm always open to collaborating on interesting projects or discussing new ideas
 Thanks for visiting my profile! Have a great day!
 
 <br><p align="center">
-  <img src="https://i.pinimg.com/736x/a5/92/19/a59219f43215655031ff5306f81e6885.jpg" width="400">
+  <img src="https://i.pinimg.com/736x/b1/3f/a4/b13fa4fc9184ce02ad661bee65cac979.jpg" width="400">
 </p>
 
