@@ -72,11 +72,6 @@ Did you know? I once automated a 6-hour manual task into a 5-minute script! 🚀
 
 ---
 
-### 🌟 **Let's Collaborate!**
-I'm always open to collaborating on interesting projects or discussing new ideas. Feel free to reach out if you'd like to work together or just chat about tech! 😊
-
----
-
 ‎🎯 You are visitor number:
 
 
