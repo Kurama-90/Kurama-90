@@ -6,7 +6,7 @@
 </a>
 
 <br><p align="center">
-  <img src="https://i.pinimg.com/originals/9f/b0/e9/9fb0e9a48e6b312f4725d9497d31c46a.gif" width="500">
+  <img src="https://i.pinimg.com/736x/91/3f/85/913f855221433040750c7d99c9cb1e0f.jpg" width="500">
 </p>
 
 
@@ -83,6 +83,6 @@ Did you know? I once automated a 6-hour manual task into a 5-minute script! 🚀
 Thanks for visiting my profile! Have a great day!
 
 <br><p align="center">
-  <img src="https://i.pinimg.com/736x/b1/3f/a4/b13fa4fc9184ce02ad661bee65cac979.jpg" width="400">
+  <img src="https://i.pinimg.com/736x/38/8d/71/388d7178e9bdf93cbdc17848bd5fdafd.jpg" width="400">
 </p>
 
