@@ -4,53 +4,49 @@
       alt="Typing SVG"
    />
 </a>
-
 <br><p align="center">
-<img width="250" height="500" alt="téléchargement" src="https://github.com/user-attachments/assets/d32652e4-c4dd-42b9-b3d4-c78bfcc8f4eb" />
- <a href="https://git.io/typing-svg">
+  <img src="https://i.pinimg.com/736x/01/f7/5a/01f75a72f4dda41e953f463953052f98.jpg" width="200">
 </p>
 
+---
+```python
+class MohamedHamed:
+    """
+    Like Kurama and his nine tails, my transferable skills naturally
+    give me a systemic vision: objective and driven by data.
+    """
 
-<br>I'm from a technical background in electromechanics, with a passion for programming, specializing in **data science**, **automation**, and **web development**. I love turning complex problems into elegant solutions through code. Let's build something amazing together! 🚀
+    background = "Electromechanical Engineering"
+    focus      = ["Data Science", "Automation", "Systems Architect"]
+    approach   = "Systems thinking, driven by data"
+
+    def solve(self, problem):
+        system = self.map_interactions(problem)
+        return self.automate(system)
+
+```
+---
+
+### `~/stack`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,cs,dotnet,html,css,php,flask,fastapi,git,github,docker,vscode,postman,linux,bash,powershell,sqlite,postgres&theme=dark" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=FF6B00" />
+  <img src="https://img.shields.io/badge/Excel-0d1117?style=for-the-badge&logo=microsoftexcel&logoColor=FF6B00" />
+  <img src="https://img.shields.io/badge/VBA-0d1117?style=for-the-badge&logo=microsoftexcel&logoColor=FF6B00" />
+</p>
 
 ---
 
-### 🌱 **Currently Learning**
-- **Data Science & Machine Learning** 🤖
-- **Automation with Python & VBA** ⚙️
-- **Virtual Assistant Development** 🎙️
-- **Natural Language Processing (NLP) & LLMs** 📚
-- **Optical Character Recognition (OCR) & Computer Vision** 👁️
-- **3D SolidWorks Custom API Development** 🛠️
-- **Game Development** 🎮
+### `~/stats`
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/9f2e8a8b1391630dfb4903dc79bfd82e/tumblr_moi8v5PmOh1r72ht7o1_500.gif" width="200">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kurama-90&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF6B00&icon_color=FF6B00&text_color=c9d1d9&ring_color=FF6B00" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kurama-90&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF6B00&text_color=c9d1d9" />
 </p>
-
----
-
-### 🛠️ **Technologies & Tools**
-
-#### **Programming Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
-![VBA](https://img.shields.io/badge/VBA-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white) 
-![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
-#### **Web Development**
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-#### **Automation & Tools**
-![Batch Scripting](https://img.shields.io/badge/Batch_Scripting-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -62,18 +58,13 @@
 
 ---
 
-### 📫 **How to Reach Me**
+### `~/How to Reach Me`
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamma2007@yahoo.com)
 
 ---
 
-### 💡 **Fun Fact**
-Did you know? I once automated a 6-hour manual task into a 5-minute script! 🚀
-
----
-
-‎🎯 You are visitor number:
+### `~/You are visitor number`
 
 
 ‎<p align="center">
@@ -84,6 +75,6 @@ Did you know? I once automated a 6-hour manual task into a 5-minute script! 🚀
 Thanks for visiting my profile! Have a great day!
 
 <br><p align="center">
-  <img src="https://i.pinimg.com/736x/38/8d/71/388d7178e9bdf93cbdc17848bd5fdafd.jpg" width="400">
+  <img src="https://i.pinimg.com/736x/b1/3f/a4/b13fa4fc9184ce02ad661bee65cac979.jpg" width="300">
 </p>
 
