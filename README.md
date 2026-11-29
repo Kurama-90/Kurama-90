@@ -6,7 +6,7 @@
 </a>
 
 <br><p align="center">
-<img width="500" height="1000" alt="téléchargement" src="https://github.com/user-attachments/assets/d32652e4-c4dd-42b9-b3d4-c78bfcc8f4eb" />
+<img width="250" height="500" alt="téléchargement" src="https://github.com/user-attachments/assets/d32652e4-c4dd-42b9-b3d4-c78bfcc8f4eb" />
  <a href="https://git.io/typing-svg">
 </p>
 
