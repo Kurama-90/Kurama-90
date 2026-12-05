@@ -11,10 +11,6 @@
 ---
 ```python
 class MohamedHamed:
-    """
-    Like Kurama and his nine tails, my transferable skills naturally
-    give me a systemic vision: objective and driven by data.
-    """
 
     background = "Electromechanical Engineering"
     focus      = ["Data Science", "Automation", "Systems Architect"]
@@ -44,7 +40,6 @@ class MohamedHamed:
 ### `~/stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kurama-90&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF6B00&icon_color=FF6B00&text_color=c9d1d9&ring_color=FF6B00" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kurama-90&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF6B00&text_color=c9d1d9" />
 </p>
 
