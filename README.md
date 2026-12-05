@@ -3,6 +3,8 @@
       src="https://readme-typing-svg.herokuapp.com?font=Arial&size=35&pause=1000&color=000000&center=true&vCenter=true&random=false&width=1000&lines=Hi+there+,+I'm+Mohamed+Hamed;Welcome+to+my+GitHub+profile!"
       alt="Typing SVG"
    />
+   
+<img src="assets/hero.svg" alt="Mohamed Hamed, engineering drawing: sense, collect, analyze, automate, with a feedback loop" width="100%" />
 
 </a>
 
