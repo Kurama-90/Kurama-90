@@ -40,6 +40,10 @@
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kurama-90&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF6B00&text_color=c9d1d9" />
 </p>
+<br/>
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Kurama-90&background=0a1a2b&border=143554&border_radius=0&ring=4de1ff&fire=4de1ff&currStreakLabel=4de1ff&sideLabels=9ccbff&currStreakNum=e3f0ff&sideNums=e3f0ff&dates=82aad4" alt="Contribution streak" />
+</p>
 
 ---
 
