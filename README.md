@@ -3,23 +3,19 @@
       src="https://readme-typing-svg.herokuapp.com?font=Arial&size=35&pause=1000&color=000000&center=true&vCenter=true&random=false&width=1000&lines=Hi+there+,+I'm+Mohamed+Hamed;Welcome+to+my+GitHub+profile!"
       alt="Typing SVG"
    />
+
 </a>
-<br><p align="center">
-  <img src="https://i.pinimg.com/736x/01/f7/5a/01f75a72f4dda41e953f463953052f98.jpg" width="200">
-</p>
 
 ---
-```python
-class MohamedHamed:
-
-    background = "Electromechanical Engineering"
-    focus      = ["Data Science", "Automation", "Systems Architect"]
-    approach   = "Systems thinking, driven by data"
-
-    def solve(self, problem):
-        system = self.map_interactions(problem)
-        return self.automate(system)
-
+```text
+╔══════════════════════════════════════════════════════╗
+║                   Hunter licence                     ║
+╠══════════════════════════════════════════════════════╣
+║  PLAYER   : Mohamed Hamed                            ║
+║  CLASS    : Electromechanical Engineer               ║
+║  MODE     : Data Science / Automation / Systems      ║
+║  STATUS   : Building the next level...               ║
+╚══════════════════════════════════════════════════════╝
 ```
 ---
 
